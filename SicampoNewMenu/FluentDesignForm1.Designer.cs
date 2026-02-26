@@ -33,9 +33,14 @@ namespace SicampoNewMenu
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(FluentDesignForm1));
             this.fluentDesignFormContainer1 = new DevExpress.XtraBars.FluentDesignSystem.FluentDesignFormContainer();
             this.accordionControl1 = new DevExpress.XtraBars.Navigation.AccordionControl();
+            this.accordionContentContainer1 = new DevExpress.XtraBars.Navigation.AccordionContentContainer();
+            this.textEdit1 = new DevExpress.XtraEditors.TextEdit();
+            this.fluentFormDefaultManager1 = new DevExpress.XtraBars.FluentDesignSystem.FluentFormDefaultManager(this.components);
+            this.labelControl2 = new DevExpress.XtraEditors.LabelControl();
             this.accordionControlElement3 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
             this.accordionControlElement1 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
             this.accordionControlElement16 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
+            this.accordionControlElement99 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
             this.accordionControlElement5 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
             this.accordionControlElement6 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
             this.accordionControlElement33 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
@@ -45,31 +50,19 @@ namespace SicampoNewMenu
             this.accordionControlElement42 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
             this.accordionControlElement43 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
             this.accordionControlElement44 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
-            this.accordionControlElement41 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
-            this.accordionControlSeparator3 = new DevExpress.XtraBars.Navigation.AccordionControlSeparator();
-            this.accordionControlElement28 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
             this.accordionControlElement32 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
-            this.accordionControlElement36 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
-            this.accordionControlElement39 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
-            this.accordionControlElement40 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
-            this.accordionControlElement59 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
-            this.accordionControlElement60 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
-            this.accordionControlElement62 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
-            this.accordionControlElement63 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
-            this.accordionControlElement25 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
+            this.accordionControlElement101 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
             this.accordionControlElement11 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
             this.accordionControlElement21 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
             this.accordionControlElement22 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
             this.accordionControlElement47 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
+            this.accordionControlElement107 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
             this.accordionControlSeparator4 = new DevExpress.XtraBars.Navigation.AccordionControlSeparator();
             this.accordionControlElement49 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
             this.accordionControlSeparator5 = new DevExpress.XtraBars.Navigation.AccordionControlSeparator();
             this.accordionControlElement20 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
             this.accordionControlSeparator6 = new DevExpress.XtraBars.Navigation.AccordionControlSeparator();
             this.accordionControlElement50 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
-            this.accordionControlElement38 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
-            this.accordionControlElement54 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
-            this.accordionControlElement65 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
             this.accordionControlElement17 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
             this.accordionControlElement52 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
             this.accordionControlElement53 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
@@ -87,91 +80,93 @@ namespace SicampoNewMenu
             this.accordionControlSeparator1 = new DevExpress.XtraBars.Navigation.AccordionControlSeparator();
             this.accordionControlElement13 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
             this.accordionControlElement34 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
+            this.accordionControlElement38 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
+            this.accordionControlElement54 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
+            this.accordionControlElement65 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
             this.accordionControlElement18 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
             this.accordionControlElement68 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
             this.accordionControlElement69 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
             this.accordionControlElement70 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
+            this.accordionControlElement113 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
+            this.accordionControlElement114 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
+            this.accordionControlElement115 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
             this.accordionControlElement19 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
             this.accordionControlElement81 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
             this.accordionControlElement35 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
             this.accordionControlElement7 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
             this.accordionControlElement9 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
+            this.accordionControlElement104 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
             this.accordionControlElement82 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
             this.accordionControlElement61 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
-            this.accordionControlElement8 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
-            this.accordionControlElement45 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
-            this.accordionControlElement27 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
             this.accordionControlElement78 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
             this.accordionControlElement30 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
             this.accordionControlElement31 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
             this.accordionControlElement37 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
             this.accordionControlElement29 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
-            this.accordionControlElement51 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
+            this.accordionControlElement46 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
             this.accordionControlElement79 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
+            this.accordionControlElement109 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
+            this.accordionControlElement51 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
+            this.accordionControlSeparator10 = new DevExpress.XtraBars.Navigation.AccordionControlSeparator();
             this.accordionControlElement83 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
+            this.accordionControlSeparator9 = new DevExpress.XtraBars.Navigation.AccordionControlSeparator();
+            this.accordionControlElement105 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
+            this.accordionControlElement106 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
+            this.accordionControlSeparator8 = new DevExpress.XtraBars.Navigation.AccordionControlSeparator();
             this.accordionControlElement84 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
+            this.accordionControlSeparator7 = new DevExpress.XtraBars.Navigation.AccordionControlSeparator();
             this.accordionControlElement80 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
             this.accordionControlElement87 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
             this.accordionControlElement88 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
             this.accordionControlElement66 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
             this.accordionControlElement64 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
+            this.accordionControlElement112 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
             this.accordionControlElement67 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
+            this.accordionControlElement110 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
+            this.accordionControlElement111 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
             this.accordionControlElement72 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
             this.accordionControlElement73 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
             this.accordionControlElement95 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
+            this.accordionControlElement56 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
             this.accordionControlElement74 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
             this.accordionControlElement93 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
             this.accordionControlElement94 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
             this.accordionControlElement75 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
             this.accordionControlElement48 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
             this.accordionControlElement96 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
+            this.accordionControlElement108 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
+            this.accordionControlElement85 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
+            this.accordionControlElement86 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
             this.accordionControlElement76 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
             this.accordionControlElement97 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
             this.accordionControlElement77 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
             this.accordionControlElement98 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
-            this.fluentFormDefaultManager1 = new DevExpress.XtraBars.FluentDesignSystem.FluentFormDefaultManager(this.components);
             this.fluentDesignFormControl1 = new DevExpress.XtraBars.FluentDesignSystem.FluentDesignFormControl();
             this.accordionControlElement2 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
             this.accordionControlElement23 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
             this.accordionControlElement24 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
             this.lookUpEdit1 = new DevExpress.XtraEditors.TextEdit();
             this.labelControl1 = new DevExpress.XtraEditors.LabelControl();
-            this.accordionControlElement99 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
-            this.accordionContentContainer1 = new DevExpress.XtraBars.Navigation.AccordionContentContainer();
-            this.labelControl2 = new DevExpress.XtraEditors.LabelControl();
-            this.textEdit1 = new DevExpress.XtraEditors.TextEdit();
-            this.accordionControlElement100 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
-            this.accordionControlElement101 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
-            this.accordionControlElement56 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
-            this.accordionControlElement85 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
-            this.accordionControlElement86 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
+            this.accordionControlElement116 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
+            this.accordionControlElement117 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
+            this.accordionControlSeparator3 = new DevExpress.XtraBars.Navigation.AccordionControlSeparator();
+            this.accordionControlElement118 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
+            this.accordionControlElement119 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
+            this.accordionControlElement120 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
+            this.accordionControlElement121 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
+            this.accordionControlElement122 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
+            this.accordionControlElement123 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
+            this.accordionControlElement124 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
             this.accordionControlElement55 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
-            this.accordionControlElement102 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
-            this.accordionControlElement103 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
-            this.accordionControlElement46 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
-            this.accordionControlElement104 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
-            this.accordionControlElement105 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
-            this.accordionControlElement106 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
-            this.accordionControlSeparator7 = new DevExpress.XtraBars.Navigation.AccordionControlSeparator();
-            this.accordionControlSeparator8 = new DevExpress.XtraBars.Navigation.AccordionControlSeparator();
-            this.accordionControlSeparator9 = new DevExpress.XtraBars.Navigation.AccordionControlSeparator();
-            this.accordionControlSeparator10 = new DevExpress.XtraBars.Navigation.AccordionControlSeparator();
-            this.accordionControlElement107 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
-            this.accordionControlElement108 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
-            this.accordionControlElement109 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
-            this.accordionControlElement110 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
-            this.accordionControlElement111 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
-            this.accordionControlElement112 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
-            this.accordionControlElement113 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
-            this.accordionControlElement114 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
-            this.accordionControlElement115 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
+            this.accordionControlElement59 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
+            this.accordionControlElement60 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
             ((System.ComponentModel.ISupportInitialize)(this.accordionControl1)).BeginInit();
             this.accordionControl1.SuspendLayout();
+            this.accordionContentContainer1.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.textEdit1.Properties)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.fluentFormDefaultManager1)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.fluentDesignFormControl1)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.lookUpEdit1.Properties)).BeginInit();
-            this.accordionContentContainer1.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.textEdit1.Properties)).BeginInit();
             this.SuspendLayout();
             // 
             // fluentDesignFormContainer1
@@ -214,8 +209,6 @@ namespace SicampoNewMenu
             this.accordionControl1.Dock = System.Windows.Forms.DockStyle.Left;
             this.accordionControl1.Elements.AddRange(new DevExpress.XtraBars.Navigation.AccordionControlElement[] {
             this.accordionControlElement3,
-            this.accordionControlElement25,
-            this.accordionControlElement100,
             this.accordionControlElement101,
             this.accordionControlElement18,
             this.accordionControlElement19,
@@ -227,12 +220,41 @@ namespace SicampoNewMenu
             this.accordionControl1.TabIndex = 1;
             this.accordionControl1.ViewType = DevExpress.XtraBars.Navigation.AccordionControlViewType.HamburgerMenu;
             // 
+            // accordionContentContainer1
+            // 
+            this.accordionContentContainer1.Controls.Add(this.textEdit1);
+            this.accordionContentContainer1.Controls.Add(this.labelControl2);
+            this.accordionContentContainer1.Name = "accordionContentContainer1";
+            this.accordionContentContainer1.Size = new System.Drawing.Size(245, 28);
+            this.accordionContentContainer1.TabIndex = 2;
+            // 
+            // textEdit1
+            // 
+            this.textEdit1.Location = new System.Drawing.Point(76, 4);
+            this.textEdit1.MenuManager = this.fluentFormDefaultManager1;
+            this.textEdit1.Name = "textEdit1";
+            this.textEdit1.Size = new System.Drawing.Size(146, 20);
+            this.textEdit1.TabIndex = 1;
+            // 
+            // fluentFormDefaultManager1
+            // 
+            this.fluentFormDefaultManager1.DockingEnabled = false;
+            this.fluentFormDefaultManager1.Form = this;
+            // 
+            // labelControl2
+            // 
+            this.labelControl2.Location = new System.Drawing.Point(33, 4);
+            this.labelControl2.Name = "labelControl2";
+            this.labelControl2.Size = new System.Drawing.Size(36, 13);
+            this.labelControl2.TabIndex = 0;
+            this.labelControl2.Text = "Buscar:";
+            // 
             // accordionControlElement3
             // 
             this.accordionControlElement3.Elements.AddRange(new DevExpress.XtraBars.Navigation.AccordionControlElement[] {
             this.accordionControlElement1,
+            this.accordionControlElement116,
             this.accordionControlElement10});
-            this.accordionControlElement3.Expanded = true;
             this.accordionControlElement3.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("accordionControlElement3.ImageOptions.Image")));
             this.accordionControlElement3.Name = "accordionControlElement3";
             this.accordionControlElement3.Text = "Padron";
@@ -243,10 +265,12 @@ namespace SicampoNewMenu
             this.accordionControlElement1.Elements.AddRange(new DevExpress.XtraBars.Navigation.AccordionControlElement[] {
             this.accordionControlElement16,
             this.accordionControlElement99,
+            this.accordionControlSeparator3,
             this.accordionControlElement5,
             this.accordionControlElement6,
             this.accordionControlElement33,
-            this.accordionControlElement4});
+            this.accordionControlElement4,
+            this.accordionControlElement118});
             this.accordionControlElement1.ImageOptions.ImageLayoutMode = DevExpress.XtraBars.Navigation.ImageLayoutMode.Squeeze;
             this.accordionControlElement1.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("accordionControlElement1.ImageOptions.SvgImage")));
             this.accordionControlElement1.Name = "accordionControlElement1";
@@ -261,13 +285,22 @@ namespace SicampoNewMenu
             this.accordionControlElement16.Style = DevExpress.XtraBars.Navigation.ElementStyle.Item;
             this.accordionControlElement16.Text = "Buscar:";
             // 
+            // accordionControlElement99
+            // 
+            this.accordionControlElement99.ContentContainer = this.accordionContentContainer1;
+            this.accordionControlElement99.Expanded = true;
+            this.accordionControlElement99.HeaderVisible = false;
+            this.accordionControlElement99.Name = "accordionControlElement99";
+            this.accordionControlElement99.Style = DevExpress.XtraBars.Navigation.ElementStyle.Item;
+            this.accordionControlElement99.Text = "Element99";
+            // 
             // accordionControlElement5
             // 
             this.accordionControlElement5.ImageOptions.ImageLayoutMode = DevExpress.XtraBars.Navigation.ImageLayoutMode.Squeeze;
             this.accordionControlElement5.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("accordionControlElement5.ImageOptions.SvgImage")));
             this.accordionControlElement5.Name = "accordionControlElement5";
             this.accordionControlElement5.Style = DevExpress.XtraBars.Navigation.ElementStyle.Item;
-            this.accordionControlElement5.Text = "Nuevo Contacto";
+            this.accordionControlElement5.Text = "Registro de Contactos";
             // 
             // accordionControlElement6
             // 
@@ -275,7 +308,7 @@ namespace SicampoNewMenu
             this.accordionControlElement6.ImageOptions.ImageLayoutMode = DevExpress.XtraBars.Navigation.ImageLayoutMode.Stretch;
             this.accordionControlElement6.Name = "accordionControlElement6";
             this.accordionControlElement6.Style = DevExpress.XtraBars.Navigation.ElementStyle.Item;
-            this.accordionControlElement6.Text = "Nueva Entidad";
+            this.accordionControlElement6.Text = "Documentación del Contacto";
             // 
             // accordionControlElement33
             // 
@@ -289,18 +322,14 @@ namespace SicampoNewMenu
             // 
             this.accordionControlElement4.Name = "accordionControlElement4";
             this.accordionControlElement4.Style = DevExpress.XtraBars.Navigation.ElementStyle.Item;
-            this.accordionControlElement4.Text = "Trabajadores de campo";
+            this.accordionControlElement4.Text = "Homonimias";
             // 
             // accordionControlElement10
             // 
             this.accordionControlElement10.Elements.AddRange(new DevExpress.XtraBars.Navigation.AccordionControlElement[] {
-            this.accordionControlElement26,
+            this.accordionControlElement123,
             this.accordionControlElement42,
-            this.accordionControlElement43,
-            this.accordionControlElement44,
-            this.accordionControlElement41,
-            this.accordionControlSeparator3,
-            this.accordionControlElement28,
+            this.accordionControlElement122,
             this.accordionControlElement32});
             this.accordionControlElement10.ImageOptions.ImageLayoutMode = DevExpress.XtraBars.Navigation.ImageLayoutMode.Squeeze;
             this.accordionControlElement10.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("accordionControlElement10.ImageOptions.SvgImage")));
@@ -314,41 +343,25 @@ namespace SicampoNewMenu
             this.accordionControlElement26.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("accordionControlElement26.ImageOptions.SvgImage")));
             this.accordionControlElement26.Name = "accordionControlElement26";
             this.accordionControlElement26.Style = DevExpress.XtraBars.Navigation.ElementStyle.Item;
-            this.accordionControlElement26.Text = "Nueva Parcela";
+            this.accordionControlElement26.Text = "Registro de Parcelas";
             // 
             // accordionControlElement42
             // 
             this.accordionControlElement42.Name = "accordionControlElement42";
             this.accordionControlElement42.Style = DevExpress.XtraBars.Navigation.ElementStyle.Item;
-            this.accordionControlElement42.Text = "Gestion del catastro parcelario";
+            this.accordionControlElement42.Text = "Supervisión y Administración";
             // 
             // accordionControlElement43
             // 
             this.accordionControlElement43.Name = "accordionControlElement43";
             this.accordionControlElement43.Style = DevExpress.XtraBars.Navigation.ElementStyle.Item;
-            this.accordionControlElement43.Text = "Comprobacion de superficies";
+            this.accordionControlElement43.Text = "Especial";
             // 
             // accordionControlElement44
             // 
             this.accordionControlElement44.Name = "accordionControlElement44";
             this.accordionControlElement44.Style = DevExpress.XtraBars.Navigation.ElementStyle.Item;
-            this.accordionControlElement44.Text = "Comprobacion rapida superficies";
-            // 
-            // accordionControlElement41
-            // 
-            this.accordionControlElement41.Name = "accordionControlElement41";
-            this.accordionControlElement41.Style = DevExpress.XtraBars.Navigation.ElementStyle.Item;
-            this.accordionControlElement41.Text = "Domicilio Parcelario";
-            // 
-            // accordionControlSeparator3
-            // 
-            this.accordionControlSeparator3.Name = "accordionControlSeparator3";
-            // 
-            // accordionControlElement28
-            // 
-            this.accordionControlElement28.Name = "accordionControlElement28";
-            this.accordionControlElement28.Style = DevExpress.XtraBars.Navigation.ElementStyle.Item;
-            this.accordionControlElement28.Text = "Superficies Virtuales";
+            this.accordionControlElement44.Text = "Express";
             // 
             // accordionControlElement32
             // 
@@ -356,62 +369,17 @@ namespace SicampoNewMenu
             this.accordionControlElement32.Style = DevExpress.XtraBars.Navigation.ElementStyle.Item;
             this.accordionControlElement32.Text = "Estimado Oficial";
             // 
-            // accordionControlElement36
+            // accordionControlElement101
             // 
-            this.accordionControlElement36.Elements.AddRange(new DevExpress.XtraBars.Navigation.AccordionControlElement[] {
-            this.accordionControlElement39,
-            this.accordionControlElement40,
-            this.accordionControlElement62});
-            this.accordionControlElement36.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("accordionControlElement36.ImageOptions.Image")));
-            this.accordionControlElement36.ImageOptions.ImageLayoutMode = DevExpress.XtraBars.Navigation.ImageLayoutMode.Squeeze;
-            this.accordionControlElement36.Name = "accordionControlElement36";
-            this.accordionControlElement36.Text = "Supervision";
-            this.accordionControlElement36.Click += new System.EventHandler(this.accordionControlElement36_Click);
-            // 
-            // accordionControlElement39
-            // 
-            this.accordionControlElement39.Name = "accordionControlElement39";
-            this.accordionControlElement39.Style = DevExpress.XtraBars.Navigation.ElementStyle.Item;
-            this.accordionControlElement39.Text = "Captura de laobores";
-            // 
-            // accordionControlElement40
-            // 
-            this.accordionControlElement40.Name = "accordionControlElement40";
-            this.accordionControlElement40.Style = DevExpress.XtraBars.Navigation.ElementStyle.Item;
-            this.accordionControlElement40.Text = "Avance fisico";
-            // 
-            // accordionControlElement59
-            // 
-            this.accordionControlElement59.Name = "accordionControlElement59";
-            this.accordionControlElement59.Style = DevExpress.XtraBars.Navigation.ElementStyle.Item;
-            this.accordionControlElement59.Text = "Generar contrato";
-            // 
-            // accordionControlElement60
-            // 
-            this.accordionControlElement60.Name = "accordionControlElement60";
-            this.accordionControlElement60.Style = DevExpress.XtraBars.Navigation.ElementStyle.Item;
-            this.accordionControlElement60.Text = "Nueva solicitud";
-            // 
-            // accordionControlElement62
-            // 
-            this.accordionControlElement62.Name = "accordionControlElement62";
-            this.accordionControlElement62.Style = DevExpress.XtraBars.Navigation.ElementStyle.Item;
-            this.accordionControlElement62.Text = "Firma de planos";
-            // 
-            // accordionControlElement63
-            // 
-            this.accordionControlElement63.Name = "accordionControlElement63";
-            this.accordionControlElement63.Style = DevExpress.XtraBars.Navigation.ElementStyle.Item;
-            this.accordionControlElement63.Text = "Contrato de caña libre";
-            // 
-            // accordionControlElement25
-            // 
-            this.accordionControlElement25.Elements.AddRange(new DevExpress.XtraBars.Navigation.AccordionControlElement[] {
-            this.accordionControlElement36});
-            this.accordionControlElement25.Expanded = true;
-            this.accordionControlElement25.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("accordionControlElement25.ImageOptions.SvgImage")));
-            this.accordionControlElement25.Name = "accordionControlElement25";
-            this.accordionControlElement25.Text = "Operación";
+            this.accordionControlElement101.Elements.AddRange(new DevExpress.XtraBars.Navigation.AccordionControlElement[] {
+            this.accordionControlElement11,
+            this.accordionControlElement17,
+            this.accordionControlElement14,
+            this.accordionControlElement15,
+            this.accordionControlElement38});
+            this.accordionControlElement101.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("accordionControlElement101.ImageOptions.SvgImage")));
+            this.accordionControlElement101.Name = "accordionControlElement101";
+            this.accordionControlElement101.Text = "Finanzas";
             // 
             // accordionControlElement11
             // 
@@ -449,6 +417,12 @@ namespace SicampoNewMenu
             this.accordionControlElement47.Style = DevExpress.XtraBars.Navigation.ElementStyle.Item;
             this.accordionControlElement47.Text = "Gestión de pagarés";
             // 
+            // accordionControlElement107
+            // 
+            this.accordionControlElement107.Name = "accordionControlElement107";
+            this.accordionControlElement107.Style = DevExpress.XtraBars.Navigation.ElementStyle.Item;
+            this.accordionControlElement107.Text = "Generación inversa de pagares";
+            // 
             // accordionControlSeparator4
             // 
             this.accordionControlSeparator4.Name = "accordionControlSeparator4";
@@ -478,28 +452,6 @@ namespace SicampoNewMenu
             this.accordionControlElement50.Name = "accordionControlElement50";
             this.accordionControlElement50.Style = DevExpress.XtraBars.Navigation.ElementStyle.Item;
             this.accordionControlElement50.Text = "Calculo de intereses";
-            // 
-            // accordionControlElement38
-            // 
-            this.accordionControlElement38.Elements.AddRange(new DevExpress.XtraBars.Navigation.AccordionControlElement[] {
-            this.accordionControlElement54,
-            this.accordionControlElement65});
-            this.accordionControlElement38.ImageOptions.ImageLayoutMode = DevExpress.XtraBars.Navigation.ImageLayoutMode.Squeeze;
-            this.accordionControlElement38.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("accordionControlElement38.ImageOptions.SvgImage")));
-            this.accordionControlElement38.Name = "accordionControlElement38";
-            this.accordionControlElement38.Text = "Financiamiento externo";
-            // 
-            // accordionControlElement54
-            // 
-            this.accordionControlElement54.Name = "accordionControlElement54";
-            this.accordionControlElement54.Style = DevExpress.XtraBars.Navigation.ElementStyle.Item;
-            this.accordionControlElement54.Text = "Nuevo proceso";
-            // 
-            // accordionControlElement65
-            // 
-            this.accordionControlElement65.Name = "accordionControlElement65";
-            this.accordionControlElement65.Style = DevExpress.XtraBars.Navigation.ElementStyle.Item;
-            this.accordionControlElement65.Text = "Gestionar proceso";
             // 
             // accordionControlElement17
             // 
@@ -620,12 +572,33 @@ namespace SicampoNewMenu
             this.accordionControlElement34.Style = DevExpress.XtraBars.Navigation.ElementStyle.Item;
             this.accordionControlElement34.Text = "Gestion de compensaciones";
             // 
+            // accordionControlElement38
+            // 
+            this.accordionControlElement38.Elements.AddRange(new DevExpress.XtraBars.Navigation.AccordionControlElement[] {
+            this.accordionControlElement54,
+            this.accordionControlElement65});
+            this.accordionControlElement38.ImageOptions.ImageLayoutMode = DevExpress.XtraBars.Navigation.ImageLayoutMode.Squeeze;
+            this.accordionControlElement38.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("accordionControlElement38.ImageOptions.SvgImage")));
+            this.accordionControlElement38.Name = "accordionControlElement38";
+            this.accordionControlElement38.Text = "Financiamiento externo";
+            // 
+            // accordionControlElement54
+            // 
+            this.accordionControlElement54.Name = "accordionControlElement54";
+            this.accordionControlElement54.Style = DevExpress.XtraBars.Navigation.ElementStyle.Item;
+            this.accordionControlElement54.Text = "Nuevo proceso";
+            // 
+            // accordionControlElement65
+            // 
+            this.accordionControlElement65.Name = "accordionControlElement65";
+            this.accordionControlElement65.Style = DevExpress.XtraBars.Navigation.ElementStyle.Item;
+            this.accordionControlElement65.Text = "Gestionar proceso";
+            // 
             // accordionControlElement18
             // 
             this.accordionControlElement18.Elements.AddRange(new DevExpress.XtraBars.Navigation.AccordionControlElement[] {
             this.accordionControlElement68,
             this.accordionControlElement113});
-            this.accordionControlElement18.Expanded = true;
             this.accordionControlElement18.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("accordionControlElement18.ImageOptions.Image")));
             this.accordionControlElement18.Name = "accordionControlElement18";
             this.accordionControlElement18.Text = "Gestion Corporativa";
@@ -651,6 +624,26 @@ namespace SicampoNewMenu
             this.accordionControlElement70.Style = DevExpress.XtraBars.Navigation.ElementStyle.Item;
             this.accordionControlElement70.Text = "Procesos de pago";
             // 
+            // accordionControlElement113
+            // 
+            this.accordionControlElement113.Elements.AddRange(new DevExpress.XtraBars.Navigation.AccordionControlElement[] {
+            this.accordionControlElement114,
+            this.accordionControlElement115});
+            this.accordionControlElement113.Name = "accordionControlElement113";
+            this.accordionControlElement113.Text = "Productores";
+            // 
+            // accordionControlElement114
+            // 
+            this.accordionControlElement114.Name = "accordionControlElement114";
+            this.accordionControlElement114.Style = DevExpress.XtraBars.Navigation.ElementStyle.Item;
+            this.accordionControlElement114.Text = "Listas negras";
+            // 
+            // accordionControlElement115
+            // 
+            this.accordionControlElement115.Name = "accordionControlElement115";
+            this.accordionControlElement115.Style = DevExpress.XtraBars.Navigation.ElementStyle.Item;
+            this.accordionControlElement115.Text = "Contactos nuevos";
+            // 
             // accordionControlElement19
             // 
             this.accordionControlElement19.Elements.AddRange(new DevExpress.XtraBars.Navigation.AccordionControlElement[] {
@@ -660,7 +653,6 @@ namespace SicampoNewMenu
             this.accordionControlElement79,
             this.accordionControlElement80,
             this.accordionControlElement110});
-            this.accordionControlElement19.Expanded = true;
             this.accordionControlElement19.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("accordionControlElement19.ImageOptions.SvgImage")));
             this.accordionControlElement19.Name = "accordionControlElement19";
             this.accordionControlElement19.Text = "Bases";
@@ -672,6 +664,7 @@ namespace SicampoNewMenu
             this.accordionControlElement7,
             this.accordionControlElement9,
             this.accordionControlElement104});
+            this.accordionControlElement81.Expanded = true;
             this.accordionControlElement81.Name = "accordionControlElement81";
             this.accordionControlElement81.Text = "Organizacionales";
             // 
@@ -693,13 +686,18 @@ namespace SicampoNewMenu
             this.accordionControlElement9.Style = DevExpress.XtraBars.Navigation.ElementStyle.Item;
             this.accordionControlElement9.Text = "Grupos Administrativos";
             // 
+            // accordionControlElement104
+            // 
+            this.accordionControlElement104.Name = "accordionControlElement104";
+            this.accordionControlElement104.Style = DevExpress.XtraBars.Navigation.ElementStyle.Item;
+            this.accordionControlElement104.Text = "Frentes de Corte";
+            // 
             // accordionControlElement82
             // 
             this.accordionControlElement82.Elements.AddRange(new DevExpress.XtraBars.Navigation.AccordionControlElement[] {
             this.accordionControlElement61,
-            this.accordionControlElement8,
-            this.accordionControlElement45,
-            this.accordionControlElement27});
+            this.accordionControlElement59});
+            this.accordionControlElement82.Expanded = true;
             this.accordionControlElement82.Name = "accordionControlElement82";
             this.accordionControlElement82.Text = "Territoriales";
             // 
@@ -709,24 +707,6 @@ namespace SicampoNewMenu
             this.accordionControlElement61.Style = DevExpress.XtraBars.Navigation.ElementStyle.Item;
             this.accordionControlElement61.Text = "Zonas";
             // 
-            // accordionControlElement8
-            // 
-            this.accordionControlElement8.Name = "accordionControlElement8";
-            this.accordionControlElement8.Style = DevExpress.XtraBars.Navigation.ElementStyle.Item;
-            this.accordionControlElement8.Text = "Ejidos";
-            // 
-            // accordionControlElement45
-            // 
-            this.accordionControlElement45.Name = "accordionControlElement45";
-            this.accordionControlElement45.Style = DevExpress.XtraBars.Navigation.ElementStyle.Item;
-            this.accordionControlElement45.Text = "Alias de Ejidos";
-            // 
-            // accordionControlElement27
-            // 
-            this.accordionControlElement27.Name = "accordionControlElement27";
-            this.accordionControlElement27.Style = DevExpress.XtraBars.Navigation.ElementStyle.Item;
-            this.accordionControlElement27.Text = "Potreros";
-            // 
             // accordionControlElement78
             // 
             this.accordionControlElement78.Elements.AddRange(new DevExpress.XtraBars.Navigation.AccordionControlElement[] {
@@ -735,6 +715,7 @@ namespace SicampoNewMenu
             this.accordionControlElement37,
             this.accordionControlElement29,
             this.accordionControlElement46});
+            this.accordionControlElement78.Expanded = true;
             this.accordionControlElement78.Name = "accordionControlElement78";
             this.accordionControlElement78.Text = "Agricolas";
             // 
@@ -762,11 +743,11 @@ namespace SicampoNewMenu
             this.accordionControlElement29.Style = DevExpress.XtraBars.Navigation.ElementStyle.Item;
             this.accordionControlElement29.Text = "Variedades";
             // 
-            // accordionControlElement51
+            // accordionControlElement46
             // 
-            this.accordionControlElement51.Name = "accordionControlElement51";
-            this.accordionControlElement51.Style = DevExpress.XtraBars.Navigation.ElementStyle.Item;
-            this.accordionControlElement51.Text = "Paquetes tecnologicos";
+            this.accordionControlElement46.Name = "accordionControlElement46";
+            this.accordionControlElement46.Style = DevExpress.XtraBars.Navigation.ElementStyle.Item;
+            this.accordionControlElement46.Text = "Ciclos (PSR)";
             // 
             // accordionControlElement79
             // 
@@ -784,17 +765,57 @@ namespace SicampoNewMenu
             this.accordionControlElement79.Name = "accordionControlElement79";
             this.accordionControlElement79.Text = "Financieras";
             // 
+            // accordionControlElement109
+            // 
+            this.accordionControlElement109.Name = "accordionControlElement109";
+            this.accordionControlElement109.Style = DevExpress.XtraBars.Navigation.ElementStyle.Item;
+            this.accordionControlElement109.Text = "Cuentas contables";
+            // 
+            // accordionControlElement51
+            // 
+            this.accordionControlElement51.Name = "accordionControlElement51";
+            this.accordionControlElement51.Style = DevExpress.XtraBars.Navigation.ElementStyle.Item;
+            this.accordionControlElement51.Text = "Paquetes tecnologicos";
+            // 
+            // accordionControlSeparator10
+            // 
+            this.accordionControlSeparator10.Name = "accordionControlSeparator10";
+            // 
             // accordionControlElement83
             // 
             this.accordionControlElement83.Name = "accordionControlElement83";
             this.accordionControlElement83.Style = DevExpress.XtraBars.Navigation.ElementStyle.Item;
             this.accordionControlElement83.Text = "Tasas de interes";
             // 
+            // accordionControlSeparator9
+            // 
+            this.accordionControlSeparator9.Name = "accordionControlSeparator9";
+            // 
+            // accordionControlElement105
+            // 
+            this.accordionControlElement105.Name = "accordionControlElement105";
+            this.accordionControlElement105.Style = DevExpress.XtraBars.Navigation.ElementStyle.Item;
+            this.accordionControlElement105.Text = "Tipos de pagare";
+            // 
+            // accordionControlElement106
+            // 
+            this.accordionControlElement106.Name = "accordionControlElement106";
+            this.accordionControlElement106.Style = DevExpress.XtraBars.Navigation.ElementStyle.Item;
+            this.accordionControlElement106.Text = "Tipos de comprobacion";
+            // 
+            // accordionControlSeparator8
+            // 
+            this.accordionControlSeparator8.Name = "accordionControlSeparator8";
+            // 
             // accordionControlElement84
             // 
             this.accordionControlElement84.Name = "accordionControlElement84";
             this.accordionControlElement84.Style = DevExpress.XtraBars.Navigation.ElementStyle.Item;
             this.accordionControlElement84.Text = "Bancos";
+            // 
+            // accordionControlSeparator7
+            // 
+            this.accordionControlSeparator7.Name = "accordionControlSeparator7";
             // 
             // accordionControlElement80
             // 
@@ -832,11 +853,31 @@ namespace SicampoNewMenu
             this.accordionControlElement64.Style = DevExpress.XtraBars.Navigation.ElementStyle.Item;
             this.accordionControlElement64.Text = "Equivalencias de prorratas y cuentas";
             // 
+            // accordionControlElement112
+            // 
+            this.accordionControlElement112.Name = "accordionControlElement112";
+            this.accordionControlElement112.Style = DevExpress.XtraBars.Navigation.ElementStyle.Item;
+            this.accordionControlElement112.Text = "Vincular prorratas a distribuibles";
+            // 
             // accordionControlElement67
             // 
             this.accordionControlElement67.Name = "accordionControlElement67";
             this.accordionControlElement67.Style = DevExpress.XtraBars.Navigation.ElementStyle.Item;
             this.accordionControlElement67.Text = "Calendario de Cosecha";
+            // 
+            // accordionControlElement110
+            // 
+            this.accordionControlElement110.Elements.AddRange(new DevExpress.XtraBars.Navigation.AccordionControlElement[] {
+            this.accordionControlElement111});
+            this.accordionControlElement110.Expanded = true;
+            this.accordionControlElement110.Name = "accordionControlElement110";
+            this.accordionControlElement110.Text = "Generales";
+            // 
+            // accordionControlElement111
+            // 
+            this.accordionControlElement111.Name = "accordionControlElement111";
+            this.accordionControlElement111.Style = DevExpress.XtraBars.Navigation.ElementStyle.Item;
+            this.accordionControlElement111.Text = "Zafras";
             // 
             // accordionControlElement72
             // 
@@ -847,7 +888,6 @@ namespace SicampoNewMenu
             this.accordionControlElement85,
             this.accordionControlElement76,
             this.accordionControlElement77});
-            this.accordionControlElement72.Expanded = true;
             this.accordionControlElement72.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("accordionControlElement72.ImageOptions.SvgImage")));
             this.accordionControlElement72.Name = "accordionControlElement72";
             this.accordionControlElement72.Text = "Reportes";
@@ -865,6 +905,12 @@ namespace SicampoNewMenu
             this.accordionControlElement95.Name = "accordionControlElement95";
             this.accordionControlElement95.Style = DevExpress.XtraBars.Navigation.ElementStyle.Item;
             this.accordionControlElement95.Text = "Estado de cuenta ";
+            // 
+            // accordionControlElement56
+            // 
+            this.accordionControlElement56.Name = "accordionControlElement56";
+            this.accordionControlElement56.Style = DevExpress.XtraBars.Navigation.ElementStyle.Item;
+            this.accordionControlElement56.Text = "*Favoritos";
             // 
             // accordionControlElement74
             // 
@@ -892,7 +938,6 @@ namespace SicampoNewMenu
             this.accordionControlElement48,
             this.accordionControlElement96,
             this.accordionControlElement108});
-            this.accordionControlElement75.Expanded = true;
             this.accordionControlElement75.Name = "accordionControlElement75";
             this.accordionControlElement75.Text = "Financieros";
             // 
@@ -907,6 +952,25 @@ namespace SicampoNewMenu
             this.accordionControlElement96.Name = "accordionControlElement96";
             this.accordionControlElement96.Style = DevExpress.XtraBars.Navigation.ElementStyle.Item;
             this.accordionControlElement96.Text = "Estado de cuenta";
+            // 
+            // accordionControlElement108
+            // 
+            this.accordionControlElement108.Name = "accordionControlElement108";
+            this.accordionControlElement108.Style = DevExpress.XtraBars.Navigation.ElementStyle.Item;
+            this.accordionControlElement108.Text = "Cuentas";
+            // 
+            // accordionControlElement85
+            // 
+            this.accordionControlElement85.Elements.AddRange(new DevExpress.XtraBars.Navigation.AccordionControlElement[] {
+            this.accordionControlElement86});
+            this.accordionControlElement85.Name = "accordionControlElement85";
+            this.accordionControlElement85.Text = "Financiamiento externo";
+            // 
+            // accordionControlElement86
+            // 
+            this.accordionControlElement86.Name = "accordionControlElement86";
+            this.accordionControlElement86.Style = DevExpress.XtraBars.Navigation.ElementStyle.Item;
+            this.accordionControlElement86.Text = "Pagos en ventanilla";
             // 
             // accordionControlElement76
             // 
@@ -933,11 +997,6 @@ namespace SicampoNewMenu
             this.accordionControlElement98.Name = "accordionControlElement98";
             this.accordionControlElement98.Style = DevExpress.XtraBars.Navigation.ElementStyle.Item;
             this.accordionControlElement98.Text = "Detalle de autofacturas";
-            // 
-            // fluentFormDefaultManager1
-            // 
-            this.fluentFormDefaultManager1.DockingEnabled = false;
-            this.fluentFormDefaultManager1.Form = this;
             // 
             // fluentDesignFormControl1
             // 
@@ -984,201 +1043,91 @@ namespace SicampoNewMenu
             this.labelControl1.Size = new System.Drawing.Size(36, 13);
             this.labelControl1.TabIndex = 4;
             // 
-            // accordionControlElement99
+            // accordionControlElement116
             // 
-            this.accordionControlElement99.ContentContainer = this.accordionContentContainer1;
-            this.accordionControlElement99.Expanded = true;
-            this.accordionControlElement99.HeaderVisible = false;
-            this.accordionControlElement99.Name = "accordionControlElement99";
-            this.accordionControlElement99.Style = DevExpress.XtraBars.Navigation.ElementStyle.Item;
-            this.accordionControlElement99.Text = "Element99";
+            this.accordionControlElement116.Elements.AddRange(new DevExpress.XtraBars.Navigation.AccordionControlElement[] {
+            this.accordionControlElement117,
+            this.accordionControlElement119,
+            this.accordionControlElement120,
+            this.accordionControlElement121});
+            this.accordionControlElement116.Name = "accordionControlElement116";
+            this.accordionControlElement116.Text = "Claves";
             // 
-            // accordionContentContainer1
+            // accordionControlElement117
             // 
-            this.accordionContentContainer1.Controls.Add(this.textEdit1);
-            this.accordionContentContainer1.Controls.Add(this.labelControl2);
-            this.accordionContentContainer1.Name = "accordionContentContainer1";
-            this.accordionContentContainer1.Size = new System.Drawing.Size(0, 28);
-            this.accordionContentContainer1.TabIndex = 2;
+            this.accordionControlElement117.Name = "accordionControlElement117";
+            this.accordionControlElement117.Style = DevExpress.XtraBars.Navigation.ElementStyle.Item;
+            this.accordionControlElement117.Text = "Registro de Claves";
             // 
-            // labelControl2
+            // accordionControlSeparator3
             // 
-            this.labelControl2.Location = new System.Drawing.Point(33, 4);
-            this.labelControl2.Name = "labelControl2";
-            this.labelControl2.Size = new System.Drawing.Size(36, 13);
-            this.labelControl2.TabIndex = 0;
-            this.labelControl2.Text = "Buscar:";
+            this.accordionControlSeparator3.Name = "accordionControlSeparator3";
             // 
-            // textEdit1
+            // accordionControlElement118
             // 
-            this.textEdit1.Location = new System.Drawing.Point(76, 4);
-            this.textEdit1.MenuManager = this.fluentFormDefaultManager1;
-            this.textEdit1.Name = "textEdit1";
-            this.textEdit1.Size = new System.Drawing.Size(146, 20);
-            this.textEdit1.TabIndex = 1;
+            this.accordionControlElement118.Name = "accordionControlElement118";
+            this.accordionControlElement118.Style = DevExpress.XtraBars.Navigation.ElementStyle.Item;
+            this.accordionControlElement118.Text = "Grupos Consolidables";
             // 
-            // accordionControlElement100
+            // accordionControlElement119
             // 
-            this.accordionControlElement100.Elements.AddRange(new DevExpress.XtraBars.Navigation.AccordionControlElement[] {
-            this.accordionControlElement103,
-            this.accordionControlElement55});
-            this.accordionControlElement100.Expanded = true;
-            this.accordionControlElement100.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("accordionControlElement100.ImageOptions.SvgImage")));
-            this.accordionControlElement100.Name = "accordionControlElement100";
-            this.accordionControlElement100.Text = "Contratacion";
+            this.accordionControlElement119.Name = "accordionControlElement119";
+            this.accordionControlElement119.Style = DevExpress.XtraBars.Navigation.ElementStyle.Item;
+            this.accordionControlElement119.Text = "Trabajadores de Campo";
             // 
-            // accordionControlElement101
+            // accordionControlElement120
             // 
-            this.accordionControlElement101.Elements.AddRange(new DevExpress.XtraBars.Navigation.AccordionControlElement[] {
-            this.accordionControlElement11,
-            this.accordionControlElement17,
-            this.accordionControlElement14,
-            this.accordionControlElement15,
-            this.accordionControlElement38});
-            this.accordionControlElement101.Expanded = true;
-            this.accordionControlElement101.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("accordionControlElement101.ImageOptions.SvgImage")));
-            this.accordionControlElement101.Name = "accordionControlElement101";
-            this.accordionControlElement101.Text = "Finanzas";
+            this.accordionControlElement120.Name = "accordionControlElement120";
+            this.accordionControlElement120.Style = DevExpress.XtraBars.Navigation.ElementStyle.Item;
+            this.accordionControlElement120.Text = "Frentes de Corte";
             // 
-            // accordionControlElement56
+            // accordionControlElement121
             // 
-            this.accordionControlElement56.Name = "accordionControlElement56";
-            this.accordionControlElement56.Style = DevExpress.XtraBars.Navigation.ElementStyle.Item;
-            this.accordionControlElement56.Text = "*Favoritos";
+            this.accordionControlElement121.Name = "accordionControlElement121";
+            this.accordionControlElement121.Style = DevExpress.XtraBars.Navigation.ElementStyle.Item;
+            this.accordionControlElement121.Text = "Grupos de Cosecha";
             // 
-            // accordionControlElement85
+            // accordionControlElement122
             // 
-            this.accordionControlElement85.Elements.AddRange(new DevExpress.XtraBars.Navigation.AccordionControlElement[] {
-            this.accordionControlElement86});
-            this.accordionControlElement85.Name = "accordionControlElement85";
-            this.accordionControlElement85.Text = "Financiamiento externo";
+            this.accordionControlElement122.Elements.AddRange(new DevExpress.XtraBars.Navigation.AccordionControlElement[] {
+            this.accordionControlElement43,
+            this.accordionControlElement44});
+            this.accordionControlElement122.Name = "accordionControlElement122";
+            this.accordionControlElement122.Text = "Comprobación de Superficies";
             // 
-            // accordionControlElement86
+            // accordionControlElement123
             // 
-            this.accordionControlElement86.Name = "accordionControlElement86";
-            this.accordionControlElement86.Style = DevExpress.XtraBars.Navigation.ElementStyle.Item;
-            this.accordionControlElement86.Text = "Pagos en ventanilla";
+            this.accordionControlElement123.Elements.AddRange(new DevExpress.XtraBars.Navigation.AccordionControlElement[] {
+            this.accordionControlElement124,
+            this.accordionControlElement26});
+            this.accordionControlElement123.Name = "accordionControlElement123";
+            this.accordionControlElement123.Text = "Catástro Parcelario";
+            // 
+            // accordionControlElement124
+            // 
+            this.accordionControlElement124.Name = "accordionControlElement124";
+            this.accordionControlElement124.Style = DevExpress.XtraBars.Navigation.ElementStyle.Item;
+            this.accordionControlElement124.Text = "Asignaciones";
             // 
             // accordionControlElement55
             // 
-            this.accordionControlElement55.Elements.AddRange(new DevExpress.XtraBars.Navigation.AccordionControlElement[] {
-            this.accordionControlElement60,
-            this.accordionControlElement102});
             this.accordionControlElement55.Name = "accordionControlElement55";
-            this.accordionControlElement55.Text = "Preautorizaciones";
+            this.accordionControlElement55.Style = DevExpress.XtraBars.Navigation.ElementStyle.Item;
+            this.accordionControlElement55.Text = "Ejidos y sus Potreros";
             // 
-            // accordionControlElement102
+            // accordionControlElement59
             // 
-            this.accordionControlElement102.Name = "accordionControlElement102";
-            this.accordionControlElement102.Style = DevExpress.XtraBars.Navigation.ElementStyle.Item;
-            this.accordionControlElement102.Text = "Seguimiento";
+            this.accordionControlElement59.Elements.AddRange(new DevExpress.XtraBars.Navigation.AccordionControlElement[] {
+            this.accordionControlElement55,
+            this.accordionControlElement60});
+            this.accordionControlElement59.Name = "accordionControlElement59";
+            this.accordionControlElement59.Text = "Ejidos";
             // 
-            // accordionControlElement103
+            // accordionControlElement60
             // 
-            this.accordionControlElement103.Elements.AddRange(new DevExpress.XtraBars.Navigation.AccordionControlElement[] {
-            this.accordionControlElement59,
-            this.accordionControlElement63});
-            this.accordionControlElement103.Name = "accordionControlElement103";
-            this.accordionControlElement103.Text = "Contratos";
-            // 
-            // accordionControlElement46
-            // 
-            this.accordionControlElement46.Name = "accordionControlElement46";
-            this.accordionControlElement46.Style = DevExpress.XtraBars.Navigation.ElementStyle.Item;
-            this.accordionControlElement46.Text = "Ciclos (PSR)";
-            // 
-            // accordionControlElement104
-            // 
-            this.accordionControlElement104.Name = "accordionControlElement104";
-            this.accordionControlElement104.Style = DevExpress.XtraBars.Navigation.ElementStyle.Item;
-            this.accordionControlElement104.Text = "Frentes de Corte";
-            // 
-            // accordionControlElement105
-            // 
-            this.accordionControlElement105.Name = "accordionControlElement105";
-            this.accordionControlElement105.Style = DevExpress.XtraBars.Navigation.ElementStyle.Item;
-            this.accordionControlElement105.Text = "Tipos de pagare";
-            // 
-            // accordionControlElement106
-            // 
-            this.accordionControlElement106.Name = "accordionControlElement106";
-            this.accordionControlElement106.Style = DevExpress.XtraBars.Navigation.ElementStyle.Item;
-            this.accordionControlElement106.Text = "Tipos de comprobacion";
-            // 
-            // accordionControlSeparator7
-            // 
-            this.accordionControlSeparator7.Name = "accordionControlSeparator7";
-            // 
-            // accordionControlSeparator8
-            // 
-            this.accordionControlSeparator8.Name = "accordionControlSeparator8";
-            // 
-            // accordionControlSeparator9
-            // 
-            this.accordionControlSeparator9.Name = "accordionControlSeparator9";
-            // 
-            // accordionControlSeparator10
-            // 
-            this.accordionControlSeparator10.Name = "accordionControlSeparator10";
-            // 
-            // accordionControlElement107
-            // 
-            this.accordionControlElement107.Name = "accordionControlElement107";
-            this.accordionControlElement107.Style = DevExpress.XtraBars.Navigation.ElementStyle.Item;
-            this.accordionControlElement107.Text = "Generación inversa de pagares";
-            // 
-            // accordionControlElement108
-            // 
-            this.accordionControlElement108.Name = "accordionControlElement108";
-            this.accordionControlElement108.Style = DevExpress.XtraBars.Navigation.ElementStyle.Item;
-            this.accordionControlElement108.Text = "Cuentas";
-            // 
-            // accordionControlElement109
-            // 
-            this.accordionControlElement109.Name = "accordionControlElement109";
-            this.accordionControlElement109.Style = DevExpress.XtraBars.Navigation.ElementStyle.Item;
-            this.accordionControlElement109.Text = "Cuentas contables";
-            // 
-            // accordionControlElement110
-            // 
-            this.accordionControlElement110.Elements.AddRange(new DevExpress.XtraBars.Navigation.AccordionControlElement[] {
-            this.accordionControlElement111});
-            this.accordionControlElement110.Expanded = true;
-            this.accordionControlElement110.Name = "accordionControlElement110";
-            this.accordionControlElement110.Text = "Generales";
-            // 
-            // accordionControlElement111
-            // 
-            this.accordionControlElement111.Name = "accordionControlElement111";
-            this.accordionControlElement111.Style = DevExpress.XtraBars.Navigation.ElementStyle.Item;
-            this.accordionControlElement111.Text = "Zafras";
-            // 
-            // accordionControlElement112
-            // 
-            this.accordionControlElement112.Name = "accordionControlElement112";
-            this.accordionControlElement112.Style = DevExpress.XtraBars.Navigation.ElementStyle.Item;
-            this.accordionControlElement112.Text = "Vincular prorratas a distribuibles";
-            // 
-            // accordionControlElement113
-            // 
-            this.accordionControlElement113.Elements.AddRange(new DevExpress.XtraBars.Navigation.AccordionControlElement[] {
-            this.accordionControlElement114,
-            this.accordionControlElement115});
-            this.accordionControlElement113.Expanded = true;
-            this.accordionControlElement113.Name = "accordionControlElement113";
-            this.accordionControlElement113.Text = "Productores";
-            // 
-            // accordionControlElement114
-            // 
-            this.accordionControlElement114.Name = "accordionControlElement114";
-            this.accordionControlElement114.Style = DevExpress.XtraBars.Navigation.ElementStyle.Item;
-            this.accordionControlElement114.Text = "Listas negras";
-            // 
-            // accordionControlElement115
-            // 
-            this.accordionControlElement115.Name = "accordionControlElement115";
-            this.accordionControlElement115.Style = DevExpress.XtraBars.Navigation.ElementStyle.Item;
-            this.accordionControlElement115.Text = "Contactos nuevos";
+            this.accordionControlElement60.Name = "accordionControlElement60";
+            this.accordionControlElement60.Style = DevExpress.XtraBars.Navigation.ElementStyle.Item;
+            this.accordionControlElement60.Text = "Alias de Ejidos";
             // 
             // FluentDesignForm1
             // 
@@ -1195,12 +1144,12 @@ namespace SicampoNewMenu
             this.Text = "Sicampo";
             ((System.ComponentModel.ISupportInitialize)(this.accordionControl1)).EndInit();
             this.accordionControl1.ResumeLayout(false);
-            ((System.ComponentModel.ISupportInitialize)(this.fluentFormDefaultManager1)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.fluentDesignFormControl1)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.lookUpEdit1.Properties)).EndInit();
             this.accordionContentContainer1.ResumeLayout(false);
             this.accordionContentContainer1.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.textEdit1.Properties)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.fluentFormDefaultManager1)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.fluentDesignFormControl1)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.lookUpEdit1.Properties)).EndInit();
             this.ResumeLayout(false);
 
         }
@@ -1215,7 +1164,6 @@ namespace SicampoNewMenu
         private DevExpress.XtraBars.Navigation.AccordionControlElement accordionControlElement5;
         private DevExpress.XtraBars.Navigation.AccordionControlElement accordionControlElement6;
         private DevExpress.XtraBars.Navigation.AccordionControlElement accordionControlElement7;
-        private DevExpress.XtraBars.Navigation.AccordionControlElement accordionControlElement8;
         private DevExpress.XtraBars.Navigation.AccordionControlElement accordionControlElement9;
         private DevExpress.XtraBars.Navigation.AccordionControlElement accordionControlElement4;
         private DevExpress.XtraBars.Navigation.AccordionControlElement accordionControlElement10;
@@ -1230,27 +1178,18 @@ namespace SicampoNewMenu
         private DevExpress.XtraBars.Navigation.AccordionControlElement accordionControlElement23;
         private DevExpress.XtraBars.Navigation.AccordionControlElement accordionControlElement24;
         private DevExpress.XtraBars.Navigation.AccordionControlElement accordionControlElement1;
-        private DevExpress.XtraBars.Navigation.AccordionControlElement accordionControlElement25;
         private DevExpress.XtraBars.Navigation.AccordionControlElement accordionControlElement16;
         private DevExpress.XtraBars.Navigation.AccordionControlElement accordionControlElement26;
-        private DevExpress.XtraBars.Navigation.AccordionControlElement accordionControlElement27;
-        private DevExpress.XtraBars.Navigation.AccordionControlElement accordionControlElement28;
         private DevExpress.XtraBars.Navigation.AccordionControlElement accordionControlElement29;
         private DevExpress.XtraBars.Navigation.AccordionControlElement accordionControlElement30;
         private DevExpress.XtraBars.Navigation.AccordionControlElement accordionControlElement31;
         private DevExpress.XtraBars.Navigation.AccordionControlElement accordionControlElement32;
-        private DevExpress.XtraBars.Navigation.AccordionControlElement accordionControlElement36;
         private DevExpress.XtraBars.Navigation.AccordionControlElement accordionControlElement37;
-        private DevExpress.XtraBars.Navigation.AccordionControlElement accordionControlElement39;
-        private DevExpress.XtraBars.Navigation.AccordionControlElement accordionControlElement40;
         private DevExpress.XtraBars.Navigation.AccordionControlElement accordionControlElement33;
         private DevExpress.XtraBars.Navigation.AccordionControlElement accordionControlElement35;
-        private DevExpress.XtraBars.Navigation.AccordionControlElement accordionControlElement41;
         private DevExpress.XtraBars.Navigation.AccordionControlElement accordionControlElement42;
         private DevExpress.XtraBars.Navigation.AccordionControlElement accordionControlElement43;
         private DevExpress.XtraBars.Navigation.AccordionControlElement accordionControlElement44;
-        private DevExpress.XtraBars.Navigation.AccordionControlElement accordionControlElement45;
-        private DevExpress.XtraBars.Navigation.AccordionControlSeparator accordionControlSeparator3;
         private DevExpress.XtraBars.Navigation.AccordionControlElement accordionControlElement47;
         private DevExpress.XtraBars.Navigation.AccordionControlElement accordionControlElement48;
         private DevExpress.XtraBars.Navigation.AccordionControlElement accordionControlElement49;
@@ -1291,10 +1230,6 @@ namespace SicampoNewMenu
         private DevExpress.XtraBars.Navigation.AccordionControlSeparator accordionControlSeparator1;
         private DevExpress.XtraBars.Navigation.AccordionControlElement accordionControlElement38;
         private DevExpress.XtraBars.Navigation.AccordionControlElement accordionControlElement54;
-        private DevExpress.XtraBars.Navigation.AccordionControlElement accordionControlElement59;
-        private DevExpress.XtraBars.Navigation.AccordionControlElement accordionControlElement60;
-        private DevExpress.XtraBars.Navigation.AccordionControlElement accordionControlElement62;
-        private DevExpress.XtraBars.Navigation.AccordionControlElement accordionControlElement63;
         private DevExpress.XtraBars.Navigation.AccordionControlElement accordionControlElement65;
         private DevExpress.XtraBars.Navigation.AccordionControlElement accordionControlElement68;
         private DevExpress.XtraBars.Navigation.AccordionControlElement accordionControlElement69;
@@ -1315,14 +1250,10 @@ namespace SicampoNewMenu
         private DevExpress.XtraEditors.TextEdit textEdit1;
         private DevExpress.XtraEditors.LabelControl labelControl2;
         private DevExpress.XtraBars.Navigation.AccordionControlElement accordionControlElement99;
-        private DevExpress.XtraBars.Navigation.AccordionControlElement accordionControlElement100;
         private DevExpress.XtraBars.Navigation.AccordionControlElement accordionControlElement101;
         private DevExpress.XtraBars.Navigation.AccordionControlElement accordionControlElement56;
         private DevExpress.XtraBars.Navigation.AccordionControlElement accordionControlElement85;
         private DevExpress.XtraBars.Navigation.AccordionControlElement accordionControlElement86;
-        private DevExpress.XtraBars.Navigation.AccordionControlElement accordionControlElement55;
-        private DevExpress.XtraBars.Navigation.AccordionControlElement accordionControlElement102;
-        private DevExpress.XtraBars.Navigation.AccordionControlElement accordionControlElement103;
         private DevExpress.XtraBars.Navigation.AccordionControlElement accordionControlElement46;
         private DevExpress.XtraBars.Navigation.AccordionControlElement accordionControlElement104;
         private DevExpress.XtraBars.Navigation.AccordionControlElement accordionControlElement105;
@@ -1340,5 +1271,18 @@ namespace SicampoNewMenu
         private DevExpress.XtraBars.Navigation.AccordionControlElement accordionControlElement113;
         private DevExpress.XtraBars.Navigation.AccordionControlElement accordionControlElement114;
         private DevExpress.XtraBars.Navigation.AccordionControlElement accordionControlElement115;
+        private DevExpress.XtraBars.Navigation.AccordionControlSeparator accordionControlSeparator3;
+        private DevExpress.XtraBars.Navigation.AccordionControlElement accordionControlElement118;
+        private DevExpress.XtraBars.Navigation.AccordionControlElement accordionControlElement116;
+        private DevExpress.XtraBars.Navigation.AccordionControlElement accordionControlElement117;
+        private DevExpress.XtraBars.Navigation.AccordionControlElement accordionControlElement119;
+        private DevExpress.XtraBars.Navigation.AccordionControlElement accordionControlElement120;
+        private DevExpress.XtraBars.Navigation.AccordionControlElement accordionControlElement121;
+        private DevExpress.XtraBars.Navigation.AccordionControlElement accordionControlElement123;
+        private DevExpress.XtraBars.Navigation.AccordionControlElement accordionControlElement124;
+        private DevExpress.XtraBars.Navigation.AccordionControlElement accordionControlElement122;
+        private DevExpress.XtraBars.Navigation.AccordionControlElement accordionControlElement59;
+        private DevExpress.XtraBars.Navigation.AccordionControlElement accordionControlElement55;
+        private DevExpress.XtraBars.Navigation.AccordionControlElement accordionControlElement60;
     }
 }
